@@ -1,7 +1,7 @@
 class Aidl < Formula
   desc "CLI-first search and download manager"
   homepage "https://github.com/Mai8304/aidl"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_linux do
@@ -10,11 +10,11 @@ class Aidl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Mai8304/aidl/releases/download/v0.1.4/aidl_0.1.4_darwin_arm64.tar.gz"
-      sha256 "8f279f76b07b49b43cf418cd7b181246e9f380304312512b430c9690979c84a8"
+      url "https://github.com/Mai8304/aidl/releases/download/v0.1.5/aidl_0.1.5_darwin_arm64.tar.gz"
+      sha256 "9267145f0c13799d4f4a28d77e0b46938a66c6b24da0041a079ad444cd89a2bd"
     else
-      url "https://github.com/Mai8304/aidl/releases/download/v0.1.4/aidl_0.1.4_darwin_amd64.tar.gz"
-      sha256 "26e05519157c2ebd2d5e28c3e526848830dd87d8f01341822bd45fc93d9a2505"
+      url "https://github.com/Mai8304/aidl/releases/download/v0.1.5/aidl_0.1.5_darwin_amd64.tar.gz"
+      sha256 "c0ad21d6ef7698d667da37b96d01c5395a0a58614f787363671a7445333b617c"
     end
   end
 
